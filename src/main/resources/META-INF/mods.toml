@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+issueTrackerURL=""
+
+[[mods]]
+modId="mymusicmain"
+version="${file.jarVersion}"
+displayName="MyMusic - Main Music"
+authors="Victoriamangles"
+description='''
+100 Music Disc Slots - 5 feste Songs, 95 vom Spieler frei konfigurierbar
+(Songname, Laenge und Audiodatei selbst bestimmbar). Kombiniert Loot-Kisten-
+und Mob-Drop-Funktionen sowie konfigurierbare Ambient-Musik.
+'''
+
+[[dependencies.mymusicmain]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mymusicmain]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
