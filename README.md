@@ -9,11 +9,13 @@ Autor: Victoriamangles
 
 ## Enthalten
 - Disc1-5 (fest): eigene Tracks des Autors (DjNeratops), Audio ist im JAR enthalten:
+ ```
   1 Lost In Space (feat. KidOfVibration), 
   2 Lost in Space Vol.2, 
   3 Lost in Space Vol.3,
   4 Lost in Space Vol.4 (Prototyp), 
   5 Raid Death
+```
 - Disc6-100 (95 Slots): Name + Laenge aus `MainMusicSongs.txt`, Audio vom Spieler
 - Loot-Kisten (20 %), Mob-Drops (0.2 %), konfigurierbare Ambient-Musik-Liste
 - Erzwungener Stopp nach Ablauf der eingestellten Laenge (abschaltbar)
