@@ -43,8 +43,9 @@ Disc7: Noch einer | 180
 ### 2. Audiodateien
 Ordner: `.minecraft/config/MyMusic/Music/` (wird automatisch angelegt)
 Mono-OGG, passend zur Nummer: `disc6.ogg`, `disc7.ogg`, ...
-Konvertieren: `ffmpeg -i song.mp3 -ac 1 -c:a libvorbis -q:a 6 disc6.ogg`
-(Stereo-Dateien ignorieren den Lautstaerke-Regler!)
+Konvertieren: `ffmpeg -i song.mp3 -map 0:a:0 -ac 1 -c:a libvorbis -q:a 6 disc6.ogg`
+(Stereo-Dateien ignorieren den Lautstaerke-Regler! Dateien mit Cover-Bild
+/ Video-Datenstrom bleiben stumm - `-map 0:a:0` entfernt ihn.)
 
 ### 3. Weitere Einstellungen
 Datei: `.minecraft/config/MyMusic/mymusicmain-common.toml`
@@ -71,8 +72,3 @@ Datei: `.minecraft/config/MyMusic/mymusicmain-common.toml`
   Vorlagen abgeleitet (6 Stile x 10 Labelfarben): Stil = (Nr-41) % 6 ->
   grau, dunkelrot, weiss, blau, schwarz/Weissrand, tuerkis (Basis disc1, 7, 13,
   18, 21, 27); Labelfarbe = (Nr-41) // 6. Nur das 5x3-Pixel-Label ist anders.
-- Nicht kompiliert/getestet: bei einer Fehlermeldung beim ersten Build bitte
-  den kompletten Text schicken.
-
-## Update 26.11.2026
-Korrekturen siehe CHANGELOG_2026-11-26.md (Biom-Pools, Streaming, sichere Ambient-Liste, Java-Pfad, Auto-Stop-Fix, Privat mit OGGs). Build erfolgreich, Spieltest offen.
