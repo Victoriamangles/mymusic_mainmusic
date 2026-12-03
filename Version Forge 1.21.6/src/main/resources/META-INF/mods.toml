@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[56,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="mymusicmain"
+version="${file.jarVersion}"
+displayName="MyMusic - Main Music"
+authors="Victoriamangles"
+description='''
+Custom Music Disc Mod: 5 built-in tracks by DjNeratops and 95 free slots. Name your songs in config/MyMusic/MainMusicSongs.txt and put mono .ogg files into config/MyMusic/Music/.
+'''
+
+[[dependencies.mymusicmain]]
+    modId="forge"
+    mandatory=true
+    versionRange="[56,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mymusicmain]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.6]"
+    ordering="NONE"
+    side="BOTH"

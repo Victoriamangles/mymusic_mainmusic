@@ -1,0 +1,23 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies { classpath 'net.minecraftforge.gradle:ForgeGradle:3.+' }
+}
+apply plugin: 'net.minecraftforge.gradle'
+
+version = '1.0'
+group = 'com.victoriamangles.mymusicmain'
+archivesBaseName = 'mymusicmain'
+sourceCompatibility = targetCompatibility = '1.8'
+compileJava.options.encoding = 'UTF-8'
+
+minecraft {
+    mappings channel: 'snapshot', version: '20171003-1.12'
+}
+
+dependencies { minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2859' }
+
+jar { archiveName = 'MyMusic_MainMusic_V1.0.Jav1.12.2Forge.jar' }
+jar.finalizedBy('reobfJar')

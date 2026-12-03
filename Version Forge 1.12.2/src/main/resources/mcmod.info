@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "mymusicmain",
+    "name": "MyMusic - Main Music",
+    "version": "1.0",
+    "mcversion": "1.12.2",
+    "authorList": [
+      "Victoriamangles"
+    ],
+    "description": "Custom music disc mod - bring your own music. 100 disc slots. Put mono .ogg files (disc1.ogg ... disc100.ogg) into config/MyMusic/Music/."
+  }
+]

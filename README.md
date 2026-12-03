@@ -1,11 +1,53 @@
 # MyMusic - Main Music (V1.0 Finish)
 
-Forge 1.20.1 - 47.4.2 | modid: `mymusicmain` | Version 1.0
+Forge und NeoForge, Minecraft 1.12.2 – 26.3 | modid: `mymusicmain` | Version 1.0
 Autor: Victoriamangles
 
 100 Music Disc Slots: 5 fest vorgegeben, 95 vom Spieler frei konfigurierbar
 (Name, Laenge, Audiodatei). Laeuft parallel zu MyMusic Official/Privat
 (eigener Modid und Namespace).
+
+## Versionen
+Jeder Ordner `Version <Loader> <Minecraft>` ist ein vollständiges Projekt. Jede JAR passt nur zu genau dieser
+Minecraft-Version und diesem Loader. NeoForge 1.20.1 kann die Forge-1.20.1-JAR nutzen.
+Die Main-Music-JARs liegen nicht im Repository (je ca. 14 MB): selbst bauen, siehe unten.
+
+| Minecraft | Forge | NeoForge |
+|---|:-:|:-:|
+| 26.3 | ✔ | ✔ |
+| 26.2 | ✔ | ✔ |
+| 26.1.2 | ✔ | ✔ |
+| 1.21.11 | ✔ | ✔ |
+| 1.21.10 | ✔ | ✔ |
+| 1.21.9 | ✔ | ✔ |
+| 1.21.8 | ✔ | ✔ |
+| 1.21.7 | ✔ | ✔ |
+| 1.21.6 | ✔ | ✔ |
+| 1.21.5 | ✔ | ✔ |
+| 1.21.4 | ✔ | ✔ |
+| 1.21.3 | ✔ | ✔ |
+| 1.21.1 | ✔ | ✔ |
+| 1.21 | ✔ | ✔ |
+| 1.20.6 | ✔ | ✔ |
+| 1.20.4 | ✔ | ✔ |
+| 1.20.3 | ✔ | – |
+| 1.20.2 | ✔ | – |
+| 1.20.1 | ✔ | – |
+| 1.20 | ✔ | – |
+| 1.19.4 | ✔ | – |
+| 1.19.3 | ✔ | – |
+| 1.19.2 | ✔ | – |
+| 1.19.1 | ✔ | – |
+| 1.19 | ✔ | – |
+| 1.12.2 | ✔ | – |
+
+**Teststand:** Welt-Test (Jukebox, Truhen-Loot, Mob-Drops, ab 1.21 auch eigene Songlänge) bestanden mit
+Forge 1.19.2, 1.20.4, 1.21.1, 1.21.11, 26.3 und NeoForge 1.20.6, 1.21.1, 1.21.11, 26.3. Alle anderen Versionen sind
+gebaut, aber noch nicht getestet. Ton, Hintergrundmusik und Auto-Stop sind in den neuen Versionen noch ungeprüft.
+
+**Besonderheiten**
+- Ab 1.21 legt die Mod aus `MainMusicSongs.txt` automatisch ein Datenpaket unter `config/MyMusic/generated_songs` an.
+- 1.12.2: Config-Datei `mymusicmain-common.cfg`, Hintergrundmusik über die allgemeine Spielmusik, Komparatorwert wie Vanilla.
 
 ## Enthalten
 - Disc1-5 (fest): eigene Tracks des Autors (DjNeratops), Audio ist im JAR enthalten:
@@ -56,12 +98,17 @@ Datei: `.minecraft/config/MyMusic/mymusicmain-common.toml`
   (false = Vanilla-Verhalten, Disc bleibt in der Jukebox)
 
 ## Fuer den Modautor (Build)
-1. Die Audiodateien fuer Disc1-5 liegen bereits unter
-   `src/main/resources/assets/mymusicmain/sounds/records/disc1.ogg` bis
-   `disc5.ogg` (Mono-OGG, aus den hochgeladenen MP3s konvertiert)
-2. `gradlew.bat build` (Java-17-Pfad steht schon in gradle.properties -
-   bei anderem Pfad dort anpassen)
-3. JAR: `build/libs/MyMusic_MainMusic_V1.0_Finish.Jav1.20.1F.47.4.2.jar`
+1. Den Ordner der gewuenschten Version oeffnen (die Audiodateien fuer Disc1-5 liegen unter
+   `src/main/resources/assets/mymusicmain/sounds/records/`).
+2. `JAVA_HOME` auf das passende JDK setzen, dann `gradlew.bat build`.
+3. Die JAR liegt danach in `build/libs/`.
+
+| Minecraft | Java to build and play |
+|---|---|
+| 1.12.2 | 8 |
+| 1.19 – 1.20.4 | 17 |
+| 1.20.6 – 1.21.11 | 21 |
+| 26.x | 25 |
 
 ## Technische Hinweise
 - Es werden IMMER alle 100 Items registriert (Registry-Sicherheit fuer
