@@ -115,7 +115,7 @@ public class ModConfig {
     }
 
     private static java.util.List<Integer> readBackgroundDiscsFromFile() {
-        java.nio.file.Path path = net.neoforged.fml.loading.FMLPaths.CONFIGDIR.get().resolve("MyMusic/mymusicmain-common.toml");
+        java.nio.file.Path path = net.neoforged.fml.loading.FMLPaths.CONFIGDIR.get().resolve("MyMusic/MainMusic/mymusicmain-common.toml");
         try {
             if (java.nio.file.Files.exists(path)) {
                 String content = new String(java.nio.file.Files.readAllBytes(path), java.nio.charset.StandardCharsets.UTF_8);

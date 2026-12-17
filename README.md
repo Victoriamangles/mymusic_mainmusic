@@ -1,11 +1,13 @@
-# MyMusic - Main Music (V1.0 Finish)
+# MyMusic - Main Music (V1.1)
 
-Forge und NeoForge, Minecraft 1.12.2 – 26.3 | modid: `mymusicmain` | Version 1.0
+Forge und NeoForge, Minecraft 1.12.2 – 26.3 | modid: `mymusicmain` | Version 1.1
 Autor: Victoriamangles
 
 100 Music Disc Slots: 5 fest vorgegeben, 95 vom Spieler frei konfigurierbar
 (Name, Laenge, Audiodatei). Laeuft parallel zu MyMusic Official/Privat
-(eigener Modid und Namespace).
+(eigener Modid, Namespace und eigener Config-Ordner `config/MyMusic/MainMusic/`).
+
+**Neu in 1.1:** Eigener Ordner `config/MyMusic/MainMusic/` für Musik, `MainMusicSongs.txt` und Config. Beim Update die Dateien aus `config/MyMusic/Music/` und `config/MyMusic/MainMusicSongs.txt` dorthin verschieben; der alte Ordner wird nicht mehr gelesen. So kann die Official-Mod nie Dateien der Main Music abspielen.
 
 ## Versionen
 Jeder Ordner `Version <Loader> <Minecraft>` ist ein vollständiges Projekt. Jede JAR passt nur zu genau dieser
@@ -46,7 +48,7 @@ Forge 1.19.2, 1.20.4, 1.21.1, 1.21.11, 26.3 und NeoForge 1.20.6, 1.21.1, 1.21.11
 gebaut, aber noch nicht getestet. Ton, Hintergrundmusik und Auto-Stop sind in den neuen Versionen noch ungeprüft.
 
 **Besonderheiten**
-- Ab 1.21 legt die Mod aus `MainMusicSongs.txt` automatisch ein Datenpaket unter `config/MyMusic/generated_songs` an.
+- Ab 1.21 legt die Mod aus `MainMusicSongs.txt` automatisch ein Datenpaket unter `config/MyMusic/MainMusic/generated_songs` an.
 - 1.12.2: Config-Datei `mymusicmain-common.cfg`, Hintergrundmusik über die allgemeine Spielmusik, Komparatorwert wie Vanilla.
 
 ## Enthalten
@@ -66,7 +68,7 @@ gebaut, aber noch nicht getestet. Ton, Hintergrundmusik und Auto-Stop sind in de
 ## Fuer Spieler
 
 ### 1. Songs benennen
-Datei: `.minecraft/config/MyMusic/MainMusicSongs.txt`
+Datei: `.minecraft/config/MyMusic/MainMusic/MainMusicSongs.txt`
 (wird beim ersten Start mit Beispielen angelegt)
 
 ```
@@ -83,14 +85,14 @@ Disc7: Noch einer | 180
 - Aenderungen greifen nach einem Neustart des Spiels
 
 ### 2. Audiodateien
-Ordner: `.minecraft/config/MyMusic/Music/` (wird automatisch angelegt)
+Ordner: `.minecraft/config/MyMusic/MainMusic/Music/` (wird automatisch angelegt)
 Mono-OGG, passend zur Nummer: `disc6.ogg`, `disc7.ogg`, ...
 Konvertieren: `ffmpeg -i song.mp3 -map 0:a:0 -ac 1 -c:a libvorbis -q:a 6 disc6.ogg`
 (Stereo-Dateien ignorieren den Lautstaerke-Regler! Dateien mit Cover-Bild
 / Video-Datenstrom bleiben stumm - `-map 0:a:0` entfernt ihn.)
 
 ### 3. Weitere Einstellungen
-Datei: `.minecraft/config/MyMusic/mymusicmain-common.toml`
+Datei: `.minecraft/config/MyMusic/MainMusic/mymusicmain-common.toml`
 - Loot-Kisten / Mob-Drops: an/aus, Chance, betroffene Loot-Tables
 - `ambient_music.background_music_discs`: welche Disc-Nummern zusaetzlich als
   normale Hintergrundmusik laufen

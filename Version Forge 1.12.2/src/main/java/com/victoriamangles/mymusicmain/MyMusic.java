@@ -23,7 +23,7 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import java.util.ArrayList;
 import java.util.List;
 
-@Mod(modid = MyMusic.MODID, name = "MyMusic - Main Music", version = "1.0", acceptedMinecraftVersions = "[1.12.2]")
+@Mod(modid = MyMusic.MODID, name = "MyMusic - Main Music", version = "1.1", acceptedMinecraftVersions = "[1.12.2]")
 public class MyMusic {
 
     public static final String MODID = "mymusicmain";

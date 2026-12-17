@@ -26,7 +26,7 @@ import java.util.stream.Collectors;
 
 /**
  * Registriert automatisch einen externen, FLACHEN Ordner fuer die Disc6-100
- * Audiodateien (config/MyMusic/Music/), OHNE dass der Spieler ein Resource
+ * Audiodateien (config/MyMusic/MainMusic/Music/), OHNE dass der Spieler ein Resource
  * Pack manuell aktivieren muss.
  *
  * Erzeugt zusaetzlich DYNAMISCH:
@@ -37,7 +37,7 @@ import java.util.stream.Collectors;
 @Mod.EventBusSubscriber(modid = MyMusicMain.MODID, bus = Mod.EventBusSubscriber.Bus.MOD)
 public class ModExternalResourcePack {
 
-    private static final String FOLDER_NAME = "MyMusic/Music";
+    private static final String FOLDER_NAME = "MyMusic/MainMusic/Music";
     private static final String NAMESPACE = "mymusicmain";
     private static final String SOUND_PREFIX = "sounds/records/";
 

@@ -12,7 +12,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * Liest die Nutzer-Config config/MyMusic/MainMusicSongs.txt ein, in der Spieler
+ * Liest die Nutzer-Config config/MyMusic/MainMusic/MainMusicSongs.txt ein, in der Spieler
  * selbst Songnamen und -laengen fuer Disc6 bis Disc100 eintragen koennen.
  *
  * Format der Datei:
@@ -38,7 +38,7 @@ public class ModCustomSongs {
     public static int activeCount = 95; // Standard: alle 95 anzeigen, falls nichts anderes konfiguriert
 
     private static Path getConfigFile() {
-        return FMLPaths.CONFIGDIR.get().resolve("MyMusic/MainMusicSongs.txt");
+        return FMLPaths.CONFIGDIR.get().resolve("MyMusic/MainMusic/MainMusicSongs.txt");
     }
 
     /**

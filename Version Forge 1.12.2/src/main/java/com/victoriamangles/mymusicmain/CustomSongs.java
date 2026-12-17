@@ -14,7 +14,7 @@ import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/** config/MyMusic/MainMusicSongs.txt: names and lengths of the 95 free slots. */
+/** config/MyMusic/MainMusic/MainMusicSongs.txt: names and lengths of the 95 free slots. */
 public final class CustomSongs {
 
     private static final Pattern DISC = Pattern.compile("(?i)^Disc(\\d+):\\s*(.+?)\\s*\\|\\s*(\\d+)\\s*$");
@@ -31,7 +31,7 @@ public final class CustomSongs {
             return;
         }
         loaded = true;
-        File file = new File(Loader.instance().getConfigDir(), "MyMusic/MainMusicSongs.txt");
+        File file = new File(Loader.instance().getConfigDir(), "MyMusic/MainMusic/MainMusicSongs.txt");
         try {
             if (!file.exists()) {
                 file.getParentFile().mkdirs();

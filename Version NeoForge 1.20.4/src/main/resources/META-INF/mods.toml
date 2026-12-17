@@ -9,7 +9,7 @@ version="${file.jarVersion}"
 displayName="MyMusic - Main Music"
 authors="Victoriamangles"
 description='''
-Custom Music Disc Mod: 5 built-in tracks by DjNeratops and 95 free slots. Name your songs in config/MyMusic/MainMusicSongs.txt and put mono .ogg files into config/MyMusic/Music/.
+Custom Music Disc Mod: 5 built-in tracks by DjNeratops and 95 free slots. Name your songs in config/MyMusic/MainMusic/MainMusicSongs.txt and put mono .ogg files into config/MyMusic/MainMusic/Music/.
 '''
 
 [[dependencies.mymusicmain]]

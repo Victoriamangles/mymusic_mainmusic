@@ -14,6 +14,6 @@ public class MyMusic {
         ModItems.ITEMS.register(modEventBus);
         ModCreativeTab.CREATIVE_MODE_TABS.register(modEventBus);
 
-        container.registerConfig(net.neoforged.fml.config.ModConfig.Type.LOCAL, ModConfig.COMMON_SPEC, "MyMusic/mymusicmain-common.toml");
+        container.registerConfig(net.neoforged.fml.config.ModConfig.Type.LOCAL, ModConfig.COMMON_SPEC, "MyMusic/MainMusic/mymusicmain-common.toml");
     }
 }

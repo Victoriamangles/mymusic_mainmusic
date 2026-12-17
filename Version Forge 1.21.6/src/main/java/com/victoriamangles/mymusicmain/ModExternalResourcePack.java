@@ -29,7 +29,7 @@ import java.util.stream.Collectors;
 
 /**
  * Registriert automatisch einen externen, FLACHEN Ordner fuer die Disc6-100
- * Audiodateien (config/MyMusic/Music/), OHNE dass der Spieler ein Resource
+ * Audiodateien (config/MyMusic/MainMusic/Music/), OHNE dass der Spieler ein Resource
  * Pack manuell aktivieren muss.
  *
  * Erzeugt zusaetzlich DYNAMISCH:
@@ -40,7 +40,7 @@ import java.util.stream.Collectors;
 @Mod.EventBusSubscriber(modid = MyMusic.MODID, bus = Mod.EventBusSubscriber.Bus.BOTH)
 public class ModExternalResourcePack {
 
-    private static final String FOLDER_NAME = "MyMusic/Music";
+    private static final String FOLDER_NAME = "MyMusic/MainMusic/Music";
     private static final String NAMESPACE = "mymusicmain";
     private static final String SOUND_PREFIX = "sounds/records/";
 
@@ -133,7 +133,7 @@ public class ModExternalResourcePack {
 
     /** Song lengths are data driven since 1.21: write the lengths from MainMusicSongs.txt into a small data pack. */
     private static void addSongDataPack(AddPackFindersEvent event) {
-        Path folder = FMLPaths.CONFIGDIR.get().resolve("MyMusic/generated_songs");
+        Path folder = FMLPaths.CONFIGDIR.get().resolve("MyMusic/MainMusic/generated_songs");
         try {
             Path songs = folder.resolve("data/mymusicmain/jukebox_song");
             Files.createDirectories(songs);

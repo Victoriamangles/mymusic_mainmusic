@@ -20,7 +20,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-/** Serves config/MyMusic/Music/discN.ogg and adds background discs to the game music pool. */
+/** Serves config/MyMusic/MainMusic/Music/discN.ogg and adds background discs to the game music pool. */
 public class ExternalMusicPack implements IResourcePack {
 
     private static final String PREFIX = "sounds/records/";

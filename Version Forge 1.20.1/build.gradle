@@ -4,7 +4,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
 }
 
-version = '1.0'
+version = '1.1'
 group = 'com.victoriamangles.mymusicmain'
 
 base {
@@ -51,7 +51,7 @@ dependencies {
 }
 
 jar {
-    archiveFileName = "MyMusic_MainMusic_V1.0_Finish.Jav1.20.1F.47.4.2.jar"
+    archiveFileName = "MyMusic_MainMusic_V1.1.Jav1.20.1F.47.4.2.jar"
     manifest {
         attributes([
             "Specification-Title"     : "mymusicmain",

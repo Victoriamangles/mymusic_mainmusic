@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '[7.0.3,8)'
 }
 
-version = '1.0'
+version = '1.1'
 group = 'com.victoriamangles.mymusicmain'
 base { archivesName = 'mymusicmain' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
@@ -26,6 +26,6 @@ dependencies {
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
 jar {
-    archiveFileName = 'MyMusic_MainMusic_V1.0.Jav1.21.5Forge.jar'
+    archiveFileName = 'MyMusic_MainMusic_V1.1.Jav1.21.5Forge.jar'
     manifest { attributes('Implementation-Version': project.version) }
 }
